@@ -36,13 +36,7 @@ class ProductController extends Controller
                 'year' => 2013
             ],
             [
-                'title' => 'Black Clover',
-                'genre' => 'Adventure, Fantasy, Magic',
-                'episodes' => 170,
-                'studio' => 'Pierrot',
-                'rating' => 8.4,
-                'description' => 'Asta, a boy without magic, aims to become the Wizard King',
-                'year' => 2017
+
             ],
         ];
         
